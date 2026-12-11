@@ -1,12 +1,14 @@
-# Uwee — Hyper-Local UV Index & Tanning Response Webapp
+Uwee — Hyper-Local UV Index & Tanning Response Webapp
 
 A full-stack, mobile-friendly Next.js web application that combines real-time local UV & solar radiation data with a personalized, heuristic tanning-response estimator.
 
-**Live Demo:** [https://uwee-navy.vercel.app](https://uwee-navy.vercel.app)
+( it tells you what the uv index is in the location you are in and how much time it will take to get tanned or burned ) 
+
+Live Demo:[https://uwee-navy.vercel.app](https://uwee-navy.vercel.app)
 
 ---
 
-## Features
+Features
 
 - **Real-Time Local UV & Solar Data:** Uses browser geolocation and the [Open-Meteo API](https://open-meteo.com/) to fetch live UV index, clear-sky UV, cloud cover, sunrise/sunset, and direct/diffuse solar radiation.
 - **Personalized Exposure Estimates:** Calculates wide heuristic minute ranges for both **Direct Sun** and **Outdoor Shade** based on the user's baseline skin tone, current tan level, and diffuse-to-direct radiation ratio (`src/utils/tanningModel.ts`).
